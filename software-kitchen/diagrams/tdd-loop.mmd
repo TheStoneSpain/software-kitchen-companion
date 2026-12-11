@@ -1,0 +1,10 @@
+flowchart TD
+  A[Baseline: 4 pass] --> B[Add four acceptance tests]
+  B --> C{RED: four intended assertion failures?}
+  C -->|Error or wrong failure| D[Repair test or environment; rerun]
+  D --> C
+  C -->|Yes| E[Implement waitlist: GREEN, 8 pass]
+  E --> F[Refactor: 8 still pass]
+  F --> G[Validate current evidence and prepare packet]
+  E -->|Failure| E
+  F -->|Failure| F

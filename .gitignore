@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.runs/
+.factory/
+.venv/
+.env
+.env.*
+release-assets/
+check-results.json

@@ -1,0 +1,11 @@
+flowchart TD
+  read[Read persisted state and counter] --> remaining{Budget remains?}
+  remaining -->|no| blocked[BLOCKED]
+  remaining -->|yes| intent[Commit incremented attempt and intent]
+  intent --> worker[Invoke worker]
+  worker --> validate{Validate result}
+  validate -->|success| advance[Commit completed state and event]
+  validate -->|transient failure| read
+  validate -->|invalid evidence| blocked
+  worker -->|process crash| restart[Restart with consumed attempt]
+  restart --> read

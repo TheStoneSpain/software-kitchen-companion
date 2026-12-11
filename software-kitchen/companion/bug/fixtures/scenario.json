@@ -1,0 +1,10 @@
+{
+  "capacity": 2,
+  "guests": ["Ada", "Dana", "Ben", "Cleo"],
+  "actions": [
+    {"op": "cancel", "guest": "Ada"},
+    {"op": "cancel", "guest": "Dana"},
+    {"op": "promote"},
+    {"op": "promote"}
+  ]
+}

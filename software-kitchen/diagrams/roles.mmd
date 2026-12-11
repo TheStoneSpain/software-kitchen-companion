@@ -1,0 +1,8 @@
+flowchart TD
+  A[Owner + planner: ticket, ACs, caller path] --> B[Builder: tests, code, refactor]
+  B --> C[Verifier: commands, outcomes, content identity]
+  C --> D{Coordinator: evidence complete and current?}
+  D -->|No| B
+  D -->|Yes| E[Reviewer: diff, test relevance, findings]
+  E -->|Blocking finding| B
+  E --> F[Later: publisher and authorized approver]

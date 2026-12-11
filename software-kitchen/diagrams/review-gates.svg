@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="355" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 355" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="355"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-355)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="295" width="458" height="48" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="127.66552734374999" y="322.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,644) scale(1,-1)">PILOT ENDPOINT: READY FOR HUMAN REVIEW</text>
+			<text x="133.7332763671875" y="308.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,616) scale(1,-1)">Current local evidence; no PR, approval or merge</text>
+			<path d="M 249,295 L 249,265 Z" style="stroke: rgb(74%,54%,22%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 3, 3;"/>
+			<polygon points="249 265, 252.2325 271.209, 245.7675 271.209" style="stroke: rgb(74%,54%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,54%,22%); fill-rule: evenodd;"/>
+			<rect x="20" y="217" width="458" height="48" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="117.7371826171875" y="244.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,488) scale(1,-1)">LATER: PR + TRUSTED CI + INDEPENDENT REVIEW</text>
+			<text x="111.8565673828125" y="230.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,460) scale(1,-1)">Required checks pass / blockers resolved / current revision</text>
+			<path d="M 249,217 L 249,190 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 190, 252.2325 196.209, 245.7675 196.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<rect x="20" y="142" width="458" height="48" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="183.9569091796875" y="169.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,338) scale(1,-1)">AUTHORIZED APPROVAL</text>
+			<text x="122.93847656249999" y="155.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,310) scale(1,-1)">Approval must apply to the current reviewable revision</text>
+			<path d="M 249,142 L 249,115 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 115, 252.2325 121.209, 245.7675 121.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<rect x="20" y="67" width="458" height="48" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="130.2879638671875" y="94.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,188) scale(1,-1)">MERGE ELIGIBLE, THEN AUTHORIZED MERGE</text>
+			<text x="127.31176757812499" y="80.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,160) scale(1,-1)">Repository protections and required checks satisfied</text>
+			<path d="M 249,67 L 249,40 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 40, 252.2325 46.20896, 245.7675 46.20896" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<text x="139.862548828125" y="23" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,46) scale(1,-1)">Release and operating checks are separate.</text>
+			<text x="86.7626953125" y="5" style="font-family: Arial, sans-serif; font-style: italic; font-size: 10.5px;fill: rgb(32%,40%,43%); stroke:none;" transform="translate(0,10) scale(1,-1)">New code or missing evidence returns work to verification and review.</text>
+		</g>
+	</g>
+</svg>

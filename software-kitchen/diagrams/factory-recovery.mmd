@@ -1,0 +1,12 @@
+sequenceDiagram
+  participant C as Coordinator
+  participant L as Local SQLite
+  participant R as Fake remote SQLite
+  C->>L: Persist publish attempt 1 and stable job key
+  C->>R: ensure_pr(job key, source, base)
+  R->>R: Create one PR with unique job key
+  Note over C,R: Acknowledgement lost; process stops
+  C->>L: Resume; persist publish attempt 2
+  C->>R: ensure_pr(same key, source, base)
+  R-->>C: Return the existing PR number
+  C->>L: Commit PR_OPEN and completed event

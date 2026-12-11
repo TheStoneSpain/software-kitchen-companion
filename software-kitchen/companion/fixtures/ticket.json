@@ -1,0 +1,11 @@
+{
+  "id": "WK-001",
+  "title": "Waitlist guests when a service is full",
+  "out_of_scope": ["persistence", "promotion", "cancellation", "concurrent requests", "deduplication of guest identity"],
+  "acceptance_criteria": [
+    {"id": "AC1", "behavior": "A full service returns WAITLISTED with a one-based queue position.", "tests": ["test_waitlist.WaitlistFeature.test_full_service_waitlists_guest"]},
+    {"id": "AC2", "behavior": "Waiting guests retain arrival order.", "tests": ["test_waitlist.WaitlistFeature.test_waitlist_keeps_arrival_order"]},
+    {"id": "AC3", "behavior": "A waiting guest does not consume a confirmed seat.", "tests": ["test_waitlist.WaitlistFeature.test_waitlist_does_not_consume_a_seat"]},
+    {"id": "AC4", "behavior": "The public JSON command exposes the waitlist outcome.", "tests": ["test_waitlist.WaitlistFeature.test_public_command_returns_waitlisted"]}
+  ]
+}

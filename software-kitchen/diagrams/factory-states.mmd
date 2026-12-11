@@ -1,0 +1,13 @@
+flowchart TD
+  NEW -->|accepted ticket and plan| PLANNED
+  PLANNED -->|real lab replay| BUILT
+  BUILT -->|current required tests and evidence| VERIFIED
+  VERIFIED -->|simulated PASS| REVIEWED
+  VERIFIED -->|changes; budget remains| PLANNED
+  REVIEWED -->|idempotent fake publication| PR_OPEN
+  PR_OPEN -->|explicit simulated approval| APPROVED
+  APPROVED -->|current source and base| MERGED
+  MERGED -->|explicit simulated release| RELEASED
+  PLANNED -->|invalid output or exhausted budget| BLOCKED
+  BUILT -->|invalid evidence or exhausted budget| BLOCKED
+  VERIFIED -->|exhausted review budget| BLOCKED

@@ -1,0 +1,11 @@
+flowchart TD
+  A[Current source + required local evidence] --> B[READY_FOR_HUMAN_REVIEW: pilot ends here]
+  B -. Later production implementation .-> C[Publish PR]
+  C --> D[Trusted CI + independent review of current revision]
+  D -->|Blocker or missing evidence| E[Repair, rerun and re-review]
+  E --> D
+  D -->|Required checks pass and blockers resolved| F[Authorized approval for current revision]
+  F --> G[Repository protections satisfied: merge eligible]
+  G --> H[Authorized merge]
+  H --> I[Separate release and operating checks]
+  F -->|New reviewable change| D

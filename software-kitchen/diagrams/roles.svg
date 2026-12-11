@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="285" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 285" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="285"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-285)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="215" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="62.68066406249999" y="245.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,491) scale(1,-1)">1  OWNER + PLANNER</text>
+			<text x="63.106201171875" y="231.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,463) scale(1,-1)">Ticket / ACs / caller path</text>
+			<rect x="263" y="215" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="348.8302001953125" y="245.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,491) scale(1,-1)">2  BUILDER</text>
+			<text x="321.69580078125" y="231.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,463) scale(1,-1)">RED / GREEN / refactor</text>
+			<rect x="263" y="115" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="347.950927734375" y="145.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,291) scale(1,-1)">3  VERIFIER</text>
+			<text x="320.8037109375" y="131.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,263) scale(1,-1)">Results / content identity</text>
+			<rect x="5" y="115" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="74.498291015625" y="145.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,291) scale(1,-1)">4  COORDINATOR</text>
+			<text x="66.5950927734375" y="131.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,263) scale(1,-1)">Complete and current?</text>
+			<rect x="5" y="15" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="86.1595458984375" y="45.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,91) scale(1,-1)">5  REVIEWER</text>
+			<text x="61.34509277343749" y="31.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,63) scale(1,-1)">Behavior / tests / findings</text>
+			<rect x="263" y="15" width="230" height="55" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="340.957763671875" y="45.5" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,91) scale(1,-1)">LATER ROLES</text>
+			<text x="331.0166015625" y="31.5" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,63) scale(1,-1)">Publisher / approver</text>
+			<path d="M 235,242 L 263,242 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="263 242, 256.791 245.2325, 256.791 238.7675" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 378,215 L 378,170 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="378 170, 381.2325 176.209, 374.7675 176.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 263,142 L 235,142 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="235 142, 241.209 138.7675, 241.209 145.2325" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 120,115 L 120,70 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="120 70, 123.2325 76.20896, 116.7675 76.20896" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 235,42 L 263,42 Z" style="stroke: rgb(74%,54%,22%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 3, 3;"/>
+			<polygon points="263 42, 256.791 45.23245, 256.791 38.76755" style="stroke: rgb(74%,54%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,54%,22%); fill-rule: evenodd;"/>
+			<text x="134.6099853515625" y="191" style="font-family: Arial, sans-serif; font-style: italic; font-size: 10.5px;fill: rgb(32%,40%,43%); stroke:none;" transform="translate(0,382) scale(1,-1)">Missing evidence or blockers return to the builder</text>
+		</g>
+	</g>
+</svg>

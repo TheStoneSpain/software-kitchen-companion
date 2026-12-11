@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="445" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 445" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="445"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-445)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="382" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="149.0987548828125" y="411.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,822) scale(1,-1)">PLAN + BUILD: REPRODUCE, THEN FIX</text>
+			<text x="139.5523681640625" y="397.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,794) scale(1,-1)">14 baseline pass / 4 intended failures / 18 pass</text>
+			<rect x="20" y="302" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="161.4906005859375" y="331.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,662) scale(1,-1)">GATE 1: VERIFICATION EVIDENCE</text>
+			<text x="113.31005859375" y="317.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,634) scale(1,-1)">Required tests + B1-B4 + current source/test/ticket identity</text>
+			<rect x="20" y="222" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="141.6646728515625" y="251.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,502) scale(1,-1)">REVIEWER: EXAMINE THE CURRENT DIFF</text>
+			<text x="120.5980224609375" y="237.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,474) scale(1,-1)">Reproduction / cause / regressions / entry point / scope</text>
+			<rect x="20" y="142" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="177.822509765625" y="171.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,342) scale(1,-1)">GATE 2: REVIEW EVIDENCE</text>
+			<text x="120.8902587890625" y="157.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,314) scale(1,-1)">Complete checks / current snapshot / no open blockers</text>
+			<rect x="20" y="62" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="166.4432373046875" y="91.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,182) scale(1,-1)">REVIEW_EVIDENCE_COMPLETE</text>
+			<text x="150.6624755859375" y="77.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,154) scale(1,-1)">Local endpoint: approval NOT_GRANTED</text>
+			<path d="M 249,382 L 249,354 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 354, 252.2325 360.209, 245.7675 360.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,302 L 249,274 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 274, 252.2325 280.209, 245.7675 280.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,222 L 249,194 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 194, 252.2325 200.209, 245.7675 200.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,142 L 249,114 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 114, 252.2325 120.209, 245.7675 120.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<text x="113.899658203125" y="39" style="font-family: Arial, sans-serif; font-style: italic; font-size: 10.5px;fill: rgb(32%,40%,43%); stroke:none;" transform="translate(0,78) scale(1,-1)">A failure blocks advancement; repair, verify and re-review.</text>
+			<text x="104.009765625" y="18" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(74%,54%,22%); stroke:none;" transform="translate(0,36) scale(1,-1)">Later: trusted CI + authorized approval + protected merge.</text>
+		</g>
+	</g>
+</svg>

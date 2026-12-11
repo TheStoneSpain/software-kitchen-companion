@@ -1,0 +1,14 @@
+{
+  "id": "WK-002",
+  "title": "Consume the waiting queue when promoting a guest",
+  "reported_behavior": "With two free seats and Ben then Cleo waiting, two promotions confirm Ben twice.",
+  "expected_behavior": "Two promotions confirm Ben then Cleo and empty the queue.",
+  "scope": "Sequential in-memory calls; each promote command requests the next eligible guest.",
+  "out_of_scope": ["concurrent requests", "retry deduplication", "persistence", "guest identity policy", "automatic promotion on cancellation"],
+  "acceptance_criteria": [
+    {"id": "B1", "behavior": "Successive promotions preserve FIFO order.", "tests": ["test_promotion_regression.PromotionRegression.test_second_promotion_uses_next_guest"]},
+    {"id": "B2", "behavior": "A promoted guest leaves the waiting queue.", "tests": ["test_promotion_regression.PromotionRegression.test_promoted_guest_leaves_waitlist"]},
+    {"id": "B3", "behavior": "A drained queue cannot promote the same guest again.", "tests": ["test_promotion_regression.PromotionRegression.test_drained_queue_cannot_promote_same_guest_again"]},
+    {"id": "B4", "behavior": "The public JSON command exposes the corrected state transition.", "tests": ["test_promotion_regression.PromotionRegression.test_public_command_preserves_fifo"]}
+  ]
+}

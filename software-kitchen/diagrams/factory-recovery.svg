@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="370" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 370" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="370"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-370)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="300" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="177.258544921875" y="329.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,658) scale(1,-1)">LOCAL INTENT COMMITTED</text>
+			<text x="142.7720947265625" y="315.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,630) scale(1,-1)">Publish attempt 1; stable job identity recorded</text>
+			<rect x="20" y="220" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="163.5362548828125" y="249.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,498) scale(1,-1)">FAKE REMOTE ACCEPTS THE PR</text>
+			<text x="137.8194580078125" y="235.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,470) scale(1,-1)">One PR exists, but the acknowledgement is lost</text>
+			<rect x="20" y="140" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="193.5750732421875" y="169.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,338) scale(1,-1)">PROCESS RESTARTS</text>
+			<text x="137.81689453125" y="155.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,310) scale(1,-1)">Attempt 2 reconciles using the same job identity</text>
+			<rect x="20" y="60" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="176.0767822265625" y="89.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,178) scale(1,-1)">THE SAME PR IS RETURNED</text>
+			<text x="123.52294921874999" y="75.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,150) scale(1,-1)">Local state records PR_OPEN and its original number</text>
+			<path d="M 249,300 L 249,272 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 272, 252.2325 278.209, 245.7675 278.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,220 L 249,192 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 192, 252.2325 198.209, 245.7675 198.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,140 L 249,112 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 112, 252.2325 118.209, 245.7675 118.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<text x="68.946533203125" y="22" style="font-family: Arial, sans-serif; font-style: italic; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,44) scale(1,-1)">A local transaction does not make an arbitrary remote operation exactly once.</text>
+		</g>
+	</g>
+</svg>

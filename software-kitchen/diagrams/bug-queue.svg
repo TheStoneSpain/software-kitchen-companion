@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="370" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 370" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="370"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-370)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="310" width="458" height="48" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="171.424072265625" y="337.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,674) scale(1,-1)">AFTER TWO CANCELLATIONS</text>
+			<text x="165.2589111328125" y="323.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,646) scale(1,-1)">Confirmed: []     Waiting: [Ben, Cleo]</text>
+			<path d="M 249,310 L 120,280 Z" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="120 280, 126.7798 278.258, 125.3154 284.5549" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1; fill: rgb(61%,22%,21%); fill-rule: evenodd;"/>
+			<path d="M 249,310 L 378,280 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="378 280, 372.6846 284.5549, 371.2202 278.258" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<rect x="5" y="198" width="230" height="82" rx="8" ry="8" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="56.12841796874999" y="249.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,498) scale(1,-1)">BUG: FIRST PROMOTION</text>
+			<text x="80.6070556640625" y="235.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,470) scale(1,-1)">Confirmed: [Ben]</text>
+			<text x="73.6036376953125" y="221.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,442) scale(1,-1)">Waiting: [Ben, Cleo]</text>
+			<rect x="263" y="198" width="230" height="82" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="317.6275634765625" y="249.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,498) scale(1,-1)">FIX: FIRST PROMOTION</text>
+			<text x="338.6070556640625" y="235.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,470) scale(1,-1)">Confirmed: [Ben]</text>
+			<text x="343.8621826171875" y="221.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,442) scale(1,-1)">Waiting: [Cleo]</text>
+			<path d="M 120,198 L 120,160 Z" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="120 160, 123.2325 166.209, 116.7675 166.209" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1; fill: rgb(61%,22%,21%); fill-rule: evenodd;"/>
+			<path d="M 378,198 L 378,160 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="378 160, 381.2325 166.209, 374.7675 166.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<rect x="5" y="78" width="230" height="82" rx="8" ry="8" style="stroke: rgb(61%,22%,21%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="63.7060546875" y="129.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,258) scale(1,-1)">SECOND PROMOTION</text>
+			<text x="68.3485107421875" y="115.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,230) scale(1,-1)">Confirmed: [Ben, Ben]</text>
+			<text x="73.6036376953125" y="101.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,202) scale(1,-1)">Waiting: [Ben, Cleo]</text>
+			<rect x="263" y="78" width="230" height="82" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="321.7060546875" y="129.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,258) scale(1,-1)">SECOND PROMOTION</text>
+			<text x="324.8924560546875" y="115.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,230) scale(1,-1)">Confirmed: [Ben, Cleo]</text>
+			<text x="354.6595458984375" y="101.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,202) scale(1,-1)">Waiting: []</text>
+			<text x="116.5579833984375" y="43" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(32%,40%,43%); stroke:none;" transform="translate(0,86) scale(1,-1)">The fix removes the queue head when it is promoted.</text>
+			<text x="85.00927734375" y="23" style="font-family: Arial, sans-serif; font-style: italic; font-size: 10.5px;fill: rgb(32%,40%,43%); stroke:none;" transform="translate(0,46) scale(1,-1)">Two commands request two promotions; this is not retry deduplication.</text>
+		</g>
+	</g>
+</svg>

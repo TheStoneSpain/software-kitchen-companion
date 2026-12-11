@@ -1,0 +1,11 @@
+flowchart TD
+  A[Owner: report expected and actual behavior] --> B[Plan agent: confirm current bug and root cause]
+  B --> C[Build agent: failing regression before narrow fix]
+  C --> D{Gate 1: required tests and current evidence?}
+  D -->|No| C
+  D -->|Yes| E[Review agent: assess reproduction, cause, diff and scope]
+  E --> F{Gate 2: complete current review with no open blockers?}
+  F -->|Fix changes code| C
+  F -->|Review incomplete or stale| E
+  F -->|Yes| G[REVIEW_EVIDENCE_COMPLETE; approval NOT_GRANTED]
+  G -. Later production implementation .-> H[Trusted CI, authorized approval and protected merge]

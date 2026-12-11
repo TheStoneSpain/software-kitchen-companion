@@ -1,0 +1,7 @@
+flowchart TD
+  A[Two free seats; confirmed empty; waiting Ben then Cleo] --> B[Bug: read waiting head]
+  A --> C[Fix: remove and return waiting head]
+  B --> D[First promotion: confirmed Ben; waiting Ben and Cleo]
+  C --> E[First promotion: confirmed Ben; waiting Cleo]
+  D --> F[Second promotion: confirmed Ben twice; waiting unchanged]
+  E --> G[Second promotion: confirmed Ben and Cleo; waiting empty]

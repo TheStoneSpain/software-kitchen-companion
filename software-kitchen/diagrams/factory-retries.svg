@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="498" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 498 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="498" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="242" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="143.9923095703125" y="271.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,542) scale(1,-1)">READ PERSISTED STATE AND COUNTER</text>
+			<text x="129.3497314453125" y="257.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,514) scale(1,-1)">A process restart does not reset the attempt budget</text>
+			<rect x="20" y="167" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="181.0499267578125" y="196.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,392) scale(1,-1)">COMMIT ATTEMPT INTENT</text>
+			<text x="120.595458984375" y="182.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,364) scale(1,-1)">Increment the stage counter before invoking the worker</text>
+			<rect x="20" y="92" width="458" height="52" rx="8" ry="8" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<text x="183.662109375" y="121.0" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,242) scale(1,-1)">EXECUTE AND VALIDATE</text>
+			<text x="111.838623046875" y="107.0" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,214) scale(1,-1)">Success advances; transient failure uses remaining budget</text>
+			<path d="M 249,242 L 249,219 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 219, 252.2325 225.209, 245.7675 225.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<path d="M 249,167 L 249,144 Z" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="249 144, 252.2325 150.209, 245.7675 150.209" style="stroke: rgb(9%,41%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,40%); fill-rule: evenodd;"/>
+			<text x="115.59814453125" y="53" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,106) scale(1,-1)">Invalid evidence or exhausted budget -&gt; BLOCKED</text>
+			<text x="106.6014404296875" y="27" style="font-family: Arial, sans-serif; font-size: 10.5px;fill: rgb(9%,19%,22%); stroke:none;" transform="translate(0,54) scale(1,-1)">Three attempts means three calls total, including the first call.</text>
+		</g>
+	</g>
+</svg>

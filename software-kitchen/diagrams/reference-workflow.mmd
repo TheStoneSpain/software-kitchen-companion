@@ -1,0 +1,19 @@
+flowchart TD
+  I[Owner: accepted feature or bug and base branch] --> P[Planner: brief, slices and AC identities]
+  P --> D{Design gate passes?}
+  D -- no, budget remains --> P
+  D -- exhausted --> X[Stop or ask for missing business input]
+  D -- yes --> B[Fresh builder per slice: RED then GREEN and commit]
+  B --> V[Deterministic verifier: tests and evidence]
+  V -- failed, repair budget remains --> B
+  V -- exhausted or stalled --> X
+  V -- accepted --> R[Reviewer: findings and PR material]
+  R -- blocking findings, repair budget remains --> B
+  R --> C[Current behavior: internal review approved even if repair limit leaves findings]
+  C --> G[Proposed guard: complete current evidence and cleared review]
+  G -- missing, stale or unresolved --> X
+  G -- eligible --> S[Publisher: ready_to_ship or open PR]
+  S --> F[Optional PR feedback: separately bounded repairs]
+  F --> H[Separate repository approval and merge boundary]
+  classDef proposed fill:#fff3cd,stroke:#8a6500,stroke-dasharray:5 5
+  class G proposed
