@@ -21,6 +21,7 @@ def main():
             (['lab.py', 'demo', '--workspace', '.runs/feature'], 'feature'),
             (['bug_lab.py', 'demo', '--workspace', '.runs/bug'], 'bug'),
             (['coverage_lab.py', 'demo'], 'coverage'),
+            (['guardrails_lab.py', 'demo', '--seed', '13', '--cases', '12'], 'guardrails'),
             (['factory.py', 'evaluate'], 'adapter'),
             (['factory.py', 'capstone', '--root', '.factory/capstone'], 'capstone'),
         ]
@@ -30,9 +31,15 @@ def main():
             if run.returncode:
                 raise RuntimeError(f'{label} failed ({run.returncode})\n{run.stdout}\n{run.stderr}')
             if label in {'harness', 'policy'}:
-                count = 51 if label == 'harness' else 6
+                count = 55 if label == 'harness' else 6
                 if f'Ran {count} tests' not in run.stderr or not run.stderr.rstrip().endswith('OK'):
                     raise RuntimeError(f'Unexpected {label} result\n{run.stderr}')
+            elif label == 'guardrails':
+                data = json.loads(run.stdout)
+                assert data['result'] == 'PASS' and data['mutant'] == 'KILLED', data
+                assert data['counterexample']['code'] == 'PUBLICATION_EVIDENCE', data
+                assert data['baseline'] == data['restored'] == 'PASS', data
+                assert data['source_unchanged'] is True, data
             elif label == 'adapter':
                 data = json.loads(run.stdout)
                 assert data['matched'] == data['total'] == 7, data

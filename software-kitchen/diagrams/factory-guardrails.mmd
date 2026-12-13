@@ -1,0 +1,11 @@
+flowchart TD
+  A[Generate bounded seeded cases] --> B[Run real local controller and observe evidence]
+  B --> C[Original controller must pass]
+  C --> D[Disable publication freshness guard in a temporary copy]
+  D --> E[Replay the same cases]
+  E --> F{PUBLICATION_EVIDENCE violation?}
+  F -- No --> G[Fail: mutant survived or wrong failure]
+  F -- Yes --> H[Restore copied controller and replay]
+  H --> I{All cases pass?}
+  I -- No --> G
+  I -- Yes --> J[Save seed, counterexample and source hash]

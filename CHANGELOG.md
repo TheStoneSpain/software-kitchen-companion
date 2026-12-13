@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.0 - 2026-12-13
+
+- Add bounded seeded controller-sequence checks and a temporary-copy publication-guard mutation demo.
+- Add four harness tests, bringing the core suite to 55 tests.
+- Add an automation adoption worksheet and two SVG/Mermaid diagrams.
+- Keep the existing factory engine, lab behavior and seven-job capstone totals unchanged.
+- Match the expanded Chapters 6, 13 and 14 in the revised first-edition book.
+
 ## v1.0.0 - 2026-12-11
 
 First-edition companion release.

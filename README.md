@@ -2,7 +2,7 @@
 
 Runnable examples for **The Software Kitchen: Build Reliable AI-Assisted Factories for Features, Bugs and Pull Requests**.
 
-The first edition uses [release v1.0.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.0.0). Use that release to follow the book; `main` can receive later changes.
+The revised first edition (13 December 2026) uses [release v1.1.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.1.0). Use that release to follow the book; `main` can receive later changes.
 
 ## Start here
 
@@ -11,7 +11,7 @@ Use Python **3.11 or newer** on macOS or Linux. The course uses only Python's st
 Download the ZIP from the release page and extract it, or clone the matching tag:
 
 ```bash
-git clone --branch v1.0.0 --depth 1 \
+git clone --branch v1.1.0 --depth 1 \
   https://github.com/TheStoneSpain/software-kitchen-companion.git
 cd software-kitchen-companion
 python3 --version
@@ -23,7 +23,7 @@ From the repository or extracted archive root, run all checks:
 python3 -B scripts/check_companion.py
 ```
 
-This command uses temporary directories and can be repeated. It runs the 51-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures and duplicate-coverage demonstration.
+This command uses temporary directories and can be repeated. It runs the 55-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures the duplicate-coverage demonstration and the generated-sequence/mutation lab.
 
 ## Follow the book chapter by chapter
 
@@ -36,6 +36,7 @@ python3 -B bug_lab.py demo --workspace .runs/my-first-bug
 python3 -B factory.py capstone --root .factory/my-capstone
 python3 -B factory.py evaluate
 python3 -B coverage_lab.py demo
+python3 -B guardrails_lab.py demo --seed 13 --cases 12
 python3 -B -m unittest discover -s tests -v
 ```
 
@@ -46,7 +47,7 @@ Choose fresh workspace/root names when repeating an individual demo. An expected
 | Chapter 4: feature | `software-kitchen/companion/lab.py`, `fixtures/`, `checkpoints/` |
 | Chapter 5: bug | `software-kitchen/companion/bug_lab.py`, `bug/` |
 | Chapters 6-12: factory | `software-kitchen/companion/factory.py`, `factory_core/`, `FACTORY_CONTRACT.md` |
-| Chapter 13: test the gate | `software-kitchen/companion/coverage_lab.py` |
+| Chapter 13: test the gate | `software-kitchen/companion/coverage_lab.py` and `guardrails_lab.py` |
 | Chapter 14: capstone | `factory.py capstone` |
 | Reference case study | `software-kitchen/integrations/reference_policy.py` |
 | Editable diagrams | `software-kitchen/diagrams/` contains SVG and Mermaid versions |
@@ -77,8 +78,16 @@ This probes selected original definitions with explicit fakes for external depen
 
 ## Changes and reproducibility
 
-See [CHANGELOG.md](CHANGELOG.md), [release notes](docs/release-v1.0.0.md) and [the command contract](software-kitchen/companion/FACTORY_CONTRACT.md). When reporting a problem, include your release tag, OS, Python version, command and observed result. Remove personal data from logs before posting.
+See [CHANGELOG.md](CHANGELOG.md), [release notes](docs/release-v1.1.0.md) and [the command contract](software-kitchen/companion/FACTORY_CONTRACT.md). When reporting a problem, include your release tag, OS, Python version, command and observed result. Remove personal data from logs before posting.
 
 The repository's GitHub Actions checks run on Ubuntu with Python 3.11, 3.12 and 3.13. Release automation packages the tagged commit after those checks pass. That repository automation is separate from the simulated factory taught by the course.
 
 No open-source reuse license has been selected for this edition. Publication of the repository does not add a license grant. The commercial manuscript and publication files are maintained separately.
+
+## Added in v1.1.0
+
+The Chapter 13 guardrail lab runs bounded generated sequences through the real local controller and observes counters, journal, restart persistence and current publication evidence. Its mutation demo disables one freshness check in a temporary copy, requires a PUBLICATION_EVIDENCE failure, restores the copy and reruns the same cases. No source controller is changed. `check` and `demo` accept `--seed`, `--cases` (5-40), and an optional fresh `--report` path.
+
+`software-kitchen/companion/worksheets/automation-adoption.md` records outcomes, scope, evidence, measures and an owner decision about unattended work. Two new SVG/Mermaid diagrams explain the mutation check and adoption decision. Connection reopens and the explicit crash hook are limited simulations; they do not prove arbitrary crash or distributed recovery behavior.
+
+The earlier v1.0.0 release remains available for the 11 December files. The factory engine and its existing lifecycle contract are unchanged.
