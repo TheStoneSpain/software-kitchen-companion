@@ -4,6 +4,10 @@ Explore **Prepare → Prove → Deliver**, then inspect each block's actor, inpu
 action, output and gate. The optional Streamlit UI calls the same local factory
 controller as the CLI. It adds no live model or GitHub integration.
 
+![The app shows its current state, the selected agent block, the advancement gate and recorded TDD results.](images/app-overview.png)
+
+[Back to the companion overview](../README.md)
+
 ## Install and start
 
 Use Python 3.11+ on macOS or Linux. From the repository root:
@@ -48,6 +52,27 @@ adds a new test record for either lab.
 button operates on the job's actual current state, independently of the block
 being viewed. Reading future blocks does not grant permission to execute them.
 
+## Read the recorded results
+
+These screenshots come from the running app with its supplied teaching data.
+A build has already completed when a checkpoint is selected. The selected RED
+record preserves the earlier failing test output.
+
+### Feature: missing waitlist behavior
+
+Four baseline tests pass. RED runs eight tests and exposes four intended assertion
+failures. The later GREEN and refactor checkpoints each pass all eight tests.
+
+![Feature TDD results: baseline PASS, RED FAIL, GREEN PASS and refactor PASS, with the selected RED assertion output.](images/feature-red.png)
+
+### Bug: duplicate promotions
+
+Fourteen baseline tests pass. RED runs eighteen tests and exposes four intended
+assertion failures. The fix consumes the queue head; GREEN passes all eighteen.
+Use the code-change expander to compare the starter with the current candidate.
+
+![Bug TDD results: fourteen baseline passes, four RED failures among eighteen tests and eighteen GREEN passes, with the duplicate-promotion assertion output.](images/bug-red.png)
+
 ## Observe a blocked gate
 
 - **A required test is missing:** the fixture removes a required test after TDD.
@@ -57,6 +82,12 @@ being viewed. Reading future blocks does not grant permission to execute them.
 - **Builder exhausts its retry budget:** choose a limit of 2; after planning,
   request two builds. The job becomes BLOCKED. Restarting cannot grant more calls.
 - **Builder fails once, then recovers:** the failed attempt remains in the journal.
+
+![The required-test scenario is BLOCKED. Verification has not passed and the app explains that passing remaining tests cannot authorize advancement.](images/blocked-gate.png)
+
+In this example, a test summary can say PASS while the required evidence gate
+remains incomplete. The app removes the advancement action and preserves the
+reason and history for inspection.
 
 The retry limit includes the first call and applies per stage for the entire job.
 It is not a wall-clock, token or cost budget. Blocked runs retain their history;

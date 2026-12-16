@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="570" viewBox="0 0 1280 570" role="img" aria-labelledby="title desc">
+  <title id="title">Expected TDD checkpoints for the two labs</title>
+  <desc id="desc">Feature: 4 baseline passes, four expected assertion failures among 8 RED tests, 8 GREEN passes, and 8 refactor passes. Bug: 14 baseline passes, four expected assertion failures among 18 RED tests and 18 GREEN passes. The bug has no separate refactor checkpoint. Verification reruns the current suite. The selector replays recorded results after a complete build.</desc>
+  <rect width="1280" height="570" rx="24" fill="#102b33"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="48" font-size="15" letter-spacing="3" font-weight="700" fill="#e7b85b">WHAT TO LOOK FOR IN THE TEST RESULTS</text>
+    <text x="44" y="96" font-size="34" font-weight="700" fill="#f4f0e4">A useful failure before a passing repair.</text>
+    <rect x="44" y="130" width="1192" height="330" rx="16" fill="#ffffff"/>
+    <g fill="#102b33">
+      <text x="72" y="176" font-size="18" font-weight="700">LAB</text>
+      <text x="422" y="176" font-size="18" font-weight="700">BASELINE</text>
+      <text x="692" y="176" font-size="18" font-weight="700" fill="#9d3a36">EXPECTED RED</text>
+      <text x="1012" y="176" font-size="18" font-weight="700" fill="#147b76">GREEN</text>
+      <path d="M68 197H1212M68 322H1212" stroke="#d8e2df"/>
+      <text x="72" y="242" font-size="24" font-weight="700">Feature</text>
+      <text x="72" y="277" font-size="19">Add a waiting list</text>
+      <text x="422" y="246" font-size="30" font-weight="700">4 pass</text>
+      <text x="692" y="246" font-size="30" font-weight="700" fill="#9d3a36">4 failures</text>
+      <text x="692" y="280" font-size="18">among 8 tests</text>
+      <text x="1012" y="246" font-size="30" font-weight="700" fill="#147b76">8 pass</text>
+      <text x="1012" y="280" font-size="18">Refactor: 8 pass</text>
+      <text x="72" y="367" font-size="24" font-weight="700">Bug</text>
+      <text x="72" y="402" font-size="19">Fix duplicate promotions</text>
+      <text x="422" y="371" font-size="30" font-weight="700">14 pass</text>
+      <text x="692" y="371" font-size="30" font-weight="700" fill="#9d3a36">4 failures</text>
+      <text x="692" y="405" font-size="18">among 18 tests</text>
+      <text x="1012" y="371" font-size="30" font-weight="700" fill="#147b76">18 pass</text>
+    </g>
+    <text x="44" y="500" font-size="20" font-weight="700" fill="#f4f0e4">The build runs the sequence. The checkpoint selector replays its recorded results.</text>
+    <text x="44" y="536" font-size="17" fill="#f4f0e4">Then verification reruns the current suite. A passing test summary alone does not open the review gate.</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="590" viewBox="0 0 1280 590" role="img" aria-labelledby="title desc">
+  <title id="title">Prepare, Prove, Deliver: the learning factory</title>
+  <desc id="desc">Prepare validates the ticket and plan. Prove builds with real tests, verifies current evidence and applies a simulated review. Deliver opens a fake PR, then requires separate simulated approval, merge and release actions. Review changes return to a new build within the original retry budget. Missing evidence or exhausted attempts block progression.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#147b76"/></marker></defs>
+  <rect width="1280" height="590" rx="24" fill="#f4f0e4"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#102b33">
+    <text x="44" y="46" font-size="15" font-weight="700" letter-spacing="3">THE SOFTWARE KITCHEN · HOW THE WORK MOVES</text>
+    <text x="44" y="94" font-size="34" font-weight="700">One request. Three stages. Evidence at every handoff.</text>
+    <g>
+      <rect x="44" y="132" width="368" height="314" rx="18" fill="#ffffff" stroke="#147b76" stroke-width="2"/>
+      <circle cx="84" cy="176" r="22" fill="#102b33"/><text x="84" y="184" text-anchor="middle" font-size="24" fill="#f4f0e4" font-weight="700">1</text>
+      <text x="120" y="185" font-size="28" font-weight="700">PREPARE</text>
+      <text x="68" y="232" font-size="19" font-weight="700">Owner + planner</text>
+      <text x="68" y="272" font-size="19">Understand the request.</text>
+      <text x="68" y="301" font-size="19">Define acceptance criteria.</text>
+      <text x="68" y="330" font-size="19">Validate the teaching plan.</text>
+      <path d="M68 356H388" stroke="#d7e3df"/>
+      <text x="68" y="389" font-size="16" font-weight="700" fill="#147b76">LEAVES BEHIND</text>
+      <text x="68" y="419" font-size="19">An accepted, bounded plan</text>
+    </g>
+    <g>
+      <rect x="456" y="132" width="368" height="314" rx="18" fill="#102b33"/>
+      <circle cx="496" cy="176" r="22" fill="#e7b85b"/><text x="496" y="184" text-anchor="middle" font-size="24" font-weight="700">2</text>
+      <text x="532" y="185" font-size="28" font-weight="700" fill="#f4f0e4">PROVE</text>
+      <text x="480" y="232" font-size="19" font-weight="700" fill="#f4f0e4">Builder + verifier + reviewer</text>
+      <text x="480" y="272" font-size="19" fill="#f4f0e4">Observe RED, then GREEN.</text>
+      <text x="480" y="301" font-size="19" fill="#f4f0e4">Check current evidence.</text>
+      <text x="480" y="330" font-size="19" fill="#f4f0e4">Review the same candidate.</text>
+      <path d="M480 356H800" stroke="#49646a"/>
+      <text x="480" y="389" font-size="16" font-weight="700" fill="#e7b85b">LEAVES BEHIND</text>
+      <text x="480" y="419" font-size="19" fill="#f4f0e4">Tests + current review evidence</text>
+    </g>
+    <g>
+      <rect x="868" y="132" width="368" height="314" rx="18" fill="#ffffff" stroke="#147b76" stroke-width="2"/>
+      <circle cx="908" cy="176" r="22" fill="#102b33"/><text x="908" y="184" text-anchor="middle" font-size="24" fill="#f4f0e4" font-weight="700">3</text>
+      <text x="944" y="185" font-size="28" font-weight="700">DELIVER</text>
+      <text x="892" y="232" font-size="19" font-weight="700">Publisher + explicit decisions</text>
+      <text x="892" y="272" font-size="19">Open a fake PR, then stop.</text>
+      <text x="892" y="301" font-size="19">Simulate approval separately.</text>
+      <text x="892" y="330" font-size="19">Then simulate merge / release.</text>
+      <path d="M892 356H1212" stroke="#d7e3df"/>
+      <text x="892" y="389" font-size="16" font-weight="700" fill="#147b76">LEAVES BEHIND</text>
+      <text x="892" y="419" font-size="19">An inspectable local history</text>
+    </g>
+    <path d="M418 290H448" stroke="#147b76" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M830 290H860" stroke="#147b76" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="44" y="492" font-size="20" font-weight="700">Review changes → new build, verification and review within the original budget.</text>
+    <text x="44" y="528" font-size="20" fill="#9d3a36">Missing evidence or exhausted attempts → BLOCKED. Inspect the reason and history.</text>
+    <text x="44" y="563" font-size="16">Real tests and persisted state. Simulated agents, PRs, approval, merge and release.</text>
+  </g>
+</svg>

@@ -1,14 +1,30 @@
-# The Software Kitchen - companion code
+# The Software Kitchen — companion code
 
-Runnable examples for **The Software Kitchen: Build Reliable AI-Assisted Factories for Features, Bugs and Pull Requests**.
+**Watch a feature or bug move through a software factory, then inspect the evidence behind every decision.**
 
-The revised first edition (16 December 2026) uses [release v1.2.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0). Use that release to follow the book; `main` can receive later changes.
+Runnable examples for *The Software Kitchen: Build Reliable AI-Assisted Factories for Features, Bugs and Pull Requests*.
 
-## Start here
+![The Streamlit app showing the feature lab, Prepare–Prove–Deliver navigation, the builder's responsibilities, its advancement gate and recorded TDD results.](docs/images/app-overview.png)
 
-Use Python **3.11 or newer** on macOS or Linux. The command-line course uses only Python's standard library. No package installation, model key or external service is needed. The persisted factory uses POSIX `flock`; Windows is not supported directly.
+*Actual app screenshot from a feature run. Tests and saved state are real; agent judgments and remote operations are simulated.*
 
-Download the ZIP from the release page and extract it, or clone the matching tag:
+**[Run the app](#run-the-visual-app) · [Choose your first lab](#choose-your-first-lab) · [Visual walkthrough](docs/learning-app.md) · [Book release v1.2.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0)**
+
+## See the whole flow
+
+![Prepare validates a bounded plan. Prove builds with TDD, verifies current evidence and applies a simulated review. Deliver opens a fake PR, then requires separate simulated approval, merge and release. Review changes return to build within budget; incomplete evidence or exhausted attempts block progression.](docs/images/factory-flow.svg)
+
+| Stage | What you explore | What permits advancement |
+| --- | --- | --- |
+| **1 · Prepare** | Ticket, acceptance criteria and planner responsibilities | The plan matches the accepted teaching ticket |
+| **2 · Prove** | Builder, RED/GREEN evidence, verifier and reviewer | Required tests and current evidence; a passing simulated review |
+| **3 · Deliver** | Fake PR, approval, merge and release | A separate explicit decision at each lifecycle boundary |
+
+## Get the companion
+
+Use **Python 3.11 or newer on macOS or Linux**. The persisted factory uses POSIX `flock`; Windows is not supported directly. If `python3` is older, use a newer interpreter such as `python3.12` consistently.
+
+The revised first edition (16 December 2026) matches **v1.2.0**. Download its [release ZIP](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0), or clone the tagged code:
 
 ```bash
 git clone --branch v1.2.0 --depth 1 \
@@ -17,19 +33,61 @@ cd software-kitchen-companion
 python3 --version
 ```
 
-From the repository or extracted archive root, run all checks:
+This README on `main` includes newer screenshots and reader guidance. The v1.2.0 code and book-matching release remain unchanged.
+
+## Run the visual app
+
+From the repository or extracted archive root:
+
+```bash
+cd software-kitchen/companion
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-ui.txt
+python -m streamlit run streamlit_app.py \
+  --server.address 127.0.0.1 \
+  --browser.gatherUsageStats false
+```
+
+Open the localhost URL printed in your terminal, usually **http://127.0.0.1:8501**. Stop the server with **Ctrl+C**. On your next visit, activate the environment and repeat the final command.
+
+Streamlit is optional. Its installation needs internet access; the labs use no model key, GitHub token or paid inference service. The UI is a single-user local learning app. Runs persist on your computer and can be reopened through **Resume a saved run**.
+
+## Choose your first lab
+
+| Choose in the sidebar | Product behavior | Start with |
+| --- | --- | --- |
+| **Feature · add a waiting list** | When seats fill, put the next guest on a waiting list | Happy path, 3 attempts |
+| **Bug · repair duplicate promotions** | Remove a guest from the queue when promoting them, so they cannot be promoted twice | Happy path, 3 attempts |
+
+1. Select the lab and **Happy path**, then **Start a new run**.
+2. Click **Run planning**, then **Run build and TDD**.
+3. In **TDD results**, select **RED** and read the assertion output. Then inspect GREEN and the code diff.
+4. Click **Run verification**. Open **Review gates** to see whether the evidence is complete and current.
+5. Click **Run simulated review**, then **Open simulated PR**.
+6. Try **Simulate approval**, **Simulate merge** and **Simulate release** as separate actions.
+
+**Exploring a stage or block only changes the lesson view. The action button executes work.** A build runs its complete TDD sequence; selecting a checkpoint replays recorded results and does not pause or rerun the builder.
+
+![Feature checkpoints: 4 baseline passes, four failures among 8 RED tests, 8 GREEN passes and 8 refactor passes. Bug checkpoints: 14 baseline passes, four failures among 18 RED tests and 18 GREEN passes. Verification then reruns the current suite.](docs/images/tdd-checkpoints.svg)
+
+The bug fixture has no separate refactor checkpoint. See the [feature and bug screenshots](docs/learning-app.md#read-the-recorded-results) for actual test output.
+
+## Try a blocked gate
+
+After a happy-path run, start a new run with **A required test is missing**. Remaining tests may pass, but verification blocks the job because a required test is absent. Inspect the reason and the evidence together.
+
+Then try **Reviewer requests changes once**, or **Builder exhausts its retry budget** with a limit of 2. A restart preserves consumed attempts. Each new run has its own identity and retains previous jobs. [See the blocked-gate walkthrough](docs/learning-app.md#observe-a-blocked-gate).
+
+## Prefer the terminal?
+
+The command-line course uses only Python's standard library. From the repository root, run its complete check script:
 
 ```bash
 python3 -B scripts/check_companion.py
 ```
 
-This command uses temporary directories and can be repeated. It runs the 62-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures, the duplicate-coverage demonstration and the generated-sequence/mutation lab.
-
-## Optional interactive app
-
-Explore **Prepare → Prove → Deliver** in your browser. Select each block to see the responsible role, inputs, action, output and gate. Run either lab, inspect recorded TDD checkpoints, trigger blocked scenarios, and make separate simulated approval and merge decisions.
-
-The optional app requires Streamlit. [Install and follow the walkthrough](docs/learning-app.md). The CLI needs no third-party packages.
+It checks the 62-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures, duplicate-coverage demonstration and generated-sequence/mutation lab in temporary directories. The optional Streamlit UI checks have a [separate command](docs/learning-app.md#validate).
 
 ## Follow the book chapter by chapter
 
