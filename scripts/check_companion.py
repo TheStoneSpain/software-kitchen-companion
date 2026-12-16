@@ -31,7 +31,7 @@ def main():
             if run.returncode:
                 raise RuntimeError(f'{label} failed ({run.returncode})\n{run.stdout}\n{run.stderr}')
             if label in {'harness', 'policy'}:
-                count = 55 if label == 'harness' else 6
+                count = 62 if label == 'harness' else 6
                 if f'Ran {count} tests' not in run.stderr or not run.stderr.rstrip().endswith('OK'):
                     raise RuntimeError(f'Unexpected {label} result\n{run.stderr}')
             elif label == 'guardrails':

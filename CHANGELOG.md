@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0 — 16 December 2026
+
+Add the optional Streamlit learning app, agent/block explanations, recorded TDD evidence, review gates, saved-run resume, failure scenarios, seven harness tests, four UI tests and a new flow diagram. See [release notes](docs/release-v1.2.0.md). The CLI lifecycle remains unchanged.
+
 ## v1.1.0 - 2026-12-13
 
 - Add bounded seeded controller-sequence checks and a temporary-copy publication-guard mutation demo.

@@ -1,0 +1,2 @@
+# Optional learning interface; the command-line course remains standard-library only.
+streamlit==1.68.0

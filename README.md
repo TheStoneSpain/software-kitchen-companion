@@ -2,16 +2,16 @@
 
 Runnable examples for **The Software Kitchen: Build Reliable AI-Assisted Factories for Features, Bugs and Pull Requests**.
 
-The revised first edition (13 December 2026) uses [release v1.1.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.1.0). Use that release to follow the book; `main` can receive later changes.
+The revised first edition (16 December 2026) uses [release v1.2.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0). Use that release to follow the book; `main` can receive later changes.
 
 ## Start here
 
-Use Python **3.11 or newer** on macOS or Linux. The course uses only Python's standard library. No package installation, model key or external service is needed. The persisted factory uses POSIX `flock`; Windows is not supported directly.
+Use Python **3.11 or newer** on macOS or Linux. The command-line course uses only Python's standard library. No package installation, model key or external service is needed. The persisted factory uses POSIX `flock`; Windows is not supported directly.
 
 Download the ZIP from the release page and extract it, or clone the matching tag:
 
 ```bash
-git clone --branch v1.1.0 --depth 1 \
+git clone --branch v1.2.0 --depth 1 \
   https://github.com/TheStoneSpain/software-kitchen-companion.git
 cd software-kitchen-companion
 python3 --version
@@ -23,7 +23,13 @@ From the repository or extracted archive root, run all checks:
 python3 -B scripts/check_companion.py
 ```
 
-This command uses temporary directories and can be repeated. It runs the 55-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures the duplicate-coverage demonstration and the generated-sequence/mutation lab.
+This command uses temporary directories and can be repeated. It runs the 62-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures, the duplicate-coverage demonstration and the generated-sequence/mutation lab.
+
+## Optional interactive app
+
+Explore **Prepare → Prove → Deliver** in your browser. Select each block to see the responsible role, inputs, action, output and gate. Run either lab, inspect recorded TDD checkpoints, trigger blocked scenarios, and make separate simulated approval and merge decisions.
+
+The optional app requires Streamlit. [Install and follow the walkthrough](docs/learning-app.md). The CLI needs no third-party packages.
 
 ## Follow the book chapter by chapter
 
@@ -78,7 +84,7 @@ This probes selected original definitions with explicit fakes for external depen
 
 ## Changes and reproducibility
 
-See [CHANGELOG.md](CHANGELOG.md), [release notes](docs/release-v1.1.0.md) and [the command contract](software-kitchen/companion/FACTORY_CONTRACT.md). When reporting a problem, include your release tag, OS, Python version, command and observed result. Remove personal data from logs before posting.
+See [CHANGELOG.md](CHANGELOG.md), [release notes](docs/release-v1.2.0.md) and [the command contract](software-kitchen/companion/FACTORY_CONTRACT.md). When reporting a problem, include your release tag, OS, Python version, command and observed result. Remove personal data from logs before posting.
 
 The repository's GitHub Actions checks run on Ubuntu with Python 3.11, 3.12 and 3.13. Release automation packages the tagged commit after those checks pass. That repository automation is separate from the simulated factory taught by the course.
 
@@ -91,3 +97,7 @@ The Chapter 13 guardrail lab runs bounded generated sequences through the real l
 `software-kitchen/companion/worksheets/automation-adoption.md` records outcomes, scope, evidence, measures and an owner decision about unattended work. Two new SVG/Mermaid diagrams explain the mutation check and adoption decision. Connection reopens and the explicit crash hook are limited simulations; they do not prove arbitrary crash or distributed recovery behavior.
 
 The earlier v1.0.0 release remains available for the 11 December files. The factory engine and its existing lifecycle contract are unchanged.
+
+## Added in v1.2.0
+
+The optional Streamlit learning app uses the existing factory controller. It adds 7 harness tests and 4 UI tests, a three-stage diagram, persisted-run selection and an evidence download. Build executes the complete TDD sequence; checkpoint selection replays the recorded results. See [the app guide](docs/learning-app.md) for boundaries and failure exercises. The local UI is intended for one learner.

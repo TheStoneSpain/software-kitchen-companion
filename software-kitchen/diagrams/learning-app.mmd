@@ -1,0 +1,24 @@
+flowchart TD
+  subgraph Prepare["1 · PREPARE"]
+    ticket["Owner: accepted feature or bug ticket"] --> plan["Simulated planner: validate plan"]
+  end
+  subgraph Prove["2 · PROVE"]
+    build["Simulated builder: real baseline → RED → GREEN; feature refactor"]
+    verify["Verifier: required tests and current evidence"]
+    review{"Simulated review"}
+    build --> verify --> review
+  end
+  subgraph Deliver["3 · DELIVER"]
+    pr["Publisher: open fake PR, then stop"]
+    approve["Reader explicitly simulates approval"]
+    merge["Reader explicitly simulates merge"]
+    release["Reader explicitly simulates release"]
+    pr --> approve --> merge --> release
+  end
+  plan --> build
+  review -->|PASS and current| pr
+  review -->|CHANGES within budget| build
+  verify -->|Invalid evidence| blocked["BLOCKED: investigate; retain history"]
+  build -->|Attempts exhausted| blocked
+  review -->|Attempts exhausted| blocked
+  replay["Inspect recorded TDD checkpoints: navigation does not run tests"] -.-> build
