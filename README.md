@@ -113,8 +113,13 @@ Choose fresh workspace/root names when repeating an individual demo. An expected
 | Chapters 6-12: factory | `software-kitchen/companion/factory.py`, `factory_core/`, `FACTORY_CONTRACT.md` |
 | Chapter 13: test the gate | `software-kitchen/companion/coverage_lab.py` and `guardrails_lab.py` |
 | Chapter 14: capstone | `factory.py capstone` |
+| Chapter 15: walk through the factory, screen by screen | [Run the visual app](#run-the-visual-app) with `software-kitchen/companion/streamlit_app.py`, `learning_app.py` and `factory_core/`; follow the [app guide](docs/learning-app.md) |
 | Reference case study | `software-kitchen/integrations/reference_policy.py` |
 | Editable diagrams | `software-kitchen/diagrams/` contains SVG and Mermaid versions |
+
+Chapter 15 in the revised book follows the feature flow, then the bug flow, through **Prepare → Prove → Deliver**. Its 21 numbered figures and 21 code excerpts connect each action to the responsible role, recorded TDD results, current evidence and the gate that permits the next step. It covers the failing regression, the bug's one-line fix, verification, simulated review, and separate approval, merge and release actions. Use companion **v1.2.0** alongside the chapter.
+
+The Kindle and study editions use actual app screenshots; the paperback uses clearly labeled vector screen transcriptions for readable print. The complete chapter and publication files are maintained separately from this repository; the runnable code and [visual app guide](docs/learning-app.md) are available here.
 
 Run the standalone publication-policy exercise from the repository root:
 
