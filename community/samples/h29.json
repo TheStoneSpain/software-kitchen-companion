@@ -1,0 +1,13 @@
+{
+  "case": "h29",
+  "digest": "6c3937d76065d158958348785b9cde23044ca11feedf64fb5884179467916960",
+  "status": "complete",
+  "covered": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "findings": [],
+  "gaps": []
+}

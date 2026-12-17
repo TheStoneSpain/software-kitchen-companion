@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "AC1": "A full service returns WAITLISTED with a one-based queue position.",
+    "AC2": "Waiting guests retain arrival order.",
+    "AC3": "A waiting guest does not consume a confirmed seat.",
+    "AC4": "The public JSON command exposes the waitlist outcome."
+  },
+  "scenario": {
+    "capacity": 1,
+    "guests": [
+      "Ada",
+      "Ben",
+      "Cleo"
+    ]
+  },
+  "files": {
+    "kitchen/booking.py": "from dataclasses import dataclass\n\n\n@dataclass(frozen=True)\nclass Booking:\n    status: str\n    position: int | None = None\n\n\nclass ReservationDesk:\n    def __init__(self, capacity: int):\n        if type(capacity) is not int or capacity < 1:\n            raise ValueError('capacity must be a positive integer')\n        self.capacity = capacity\n        self.confirmed: list[str] = []\n        self.waiting: list[str] = []\n\n    def request(self, guest: str) -> Booking:\n        if not isinstance(guest, str) or not guest.strip():\n            raise ValueError('guest must be a non-empty name')\n        guest = guest.strip()\n        if len(self.confirmed) < self.capacity:\n            self.confirmed.append(guest)\n            return Booking('CONFIRMED')\n        self.waiting.append(guest)\n        return Booking('WAITLISTED', len(self.waiting))\n",
+    "kitchen/app.py": "\"\"\"Public entry point: one JSON request in, one JSON result out.\"\"\"\nimport json\nimport sys\nfrom dataclasses import asdict\n\nfrom kitchen.booking import ReservationDesk\n\n\ndef serve(payload: dict) -> dict:\n    desk = ReservationDesk(payload['capacity'])\n    bookings = [asdict(desk.request(guest)) for guest in payload['guests']]\n    return {'bookings': bookings, 'confirmed': desk.confirmed, 'waiting': desk.waiting}\n\n\ndef main() -> int:\n    try:\n        payload = json.load(sys.stdin)\n        if not isinstance(payload, dict) or not isinstance(payload.get('guests'), list):\n            raise ValueError('provide capacity and a guests list')\n        result = serve(payload)\n    except (ValueError, KeyError, TypeError) as error:\n        print(json.dumps({'error': str(error)}), file=sys.stderr)\n        return 2\n    print(json.dumps(result))\n    return 0\n\n\nif __name__ == '__main__':\n    raise SystemExit(main())\n"
+  }
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Community Edition on main - 17 December 2026
+
+Add the [Chapter 16 workshop](community/README.md), a printable field guide, nine portable role cards, eighteen skills, four offline review cases and 26 examples of the Prepare gate. The v1.2.0 lab and simulator sources stay unchanged.
+
 ## v1.2.0 — 16 December 2026
 
 Add the optional Streamlit learning app, agent/block explanations, recorded TDD evidence, review gates, saved-run resume, failure scenarios, seven harness tests, four UI tests and a new flow diagram. See [release notes](docs/release-v1.2.0.md). The CLI lifecycle remains unchanged.

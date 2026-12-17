@@ -1,4 +1,4 @@
-# The Software Kitchen — companion code
+# The Software Kitchen | Community Edition
 
 **Watch a feature or bug move through a software factory, then inspect the evidence behind every decision.**
 
@@ -8,7 +8,7 @@ Runnable examples for *The Software Kitchen: Build Reliable AI-Assisted Factorie
 
 *Actual app screenshot from a feature run. Tests and saved state are real; agent judgments and remote operations are simulated.*
 
-**[Run the app](#run-the-visual-app) · [Choose your first lab](#choose-your-first-lab) · [Visual walkthrough](docs/learning-app.md) · [Book release v1.2.0](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0)**
+**[Try Chapter 16](#community-edition-workshop) · [Run the app](#run-the-visual-app) · [Choose your first lab](#choose-your-first-lab) · [Visual walkthrough](docs/learning-app.md) · [Chapters 1-15 release](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0)**
 
 ## See the whole flow
 
@@ -24,16 +24,32 @@ Runnable examples for *The Software Kitchen: Build Reliable AI-Assisted Factorie
 
 Use **Python 3.11 or newer on macOS or Linux**. The persisted factory uses POSIX `flock`; Windows is not supported directly. If `python3` is older, use a newer interpreter such as `python3.12` consistently.
 
-The revised first edition (16 December 2026) matches **v1.2.0**. Download its [release ZIP](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0), or clone the tagged code:
+For the complete book, including Chapter 16, [download the Community Edition ZIP](https://github.com/TheStoneSpain/software-kitchen-companion/archive/refs/heads/main.zip) and extract it, or clone the repository.
 
 ```bash
-git clone --branch v1.2.0 --depth 1 \
-  https://github.com/TheStoneSpain/software-kitchen-companion.git
+git clone --depth 1 https://github.com/TheStoneSpain/software-kitchen-companion.git
 cd software-kitchen-companion
 python3 --version
 ```
 
-This README on `main` includes newer screenshots and reader guidance. The v1.2.0 code and book-matching release remain unchanged.
+The [v1.2.0 release](https://github.com/TheStoneSpain/software-kitchen-companion/releases/tag/v1.2.0) preserves the simulator and lab code used in Chapters 1-15. If you have that archive, download the Community Edition above to get the additional `community/` directory. You can leave your existing lab runs where they are.
+
+## Community Edition workshop
+
+**Why does the first promotion look right even when the code is broken?** The [Chapter 16 workshop](community/README.md) lets you follow a reviewer from that question to the exact line that causes the next promotion to fail. The [illustrated field guide](community/field-guide.pdf) connects nine [role cards](community/agents/) to eighteen [skills](community/skills/). Start with the [Debugger](community/agents/debugger.md) and [Architect](community/agents/architect.md).
+
+From the repository root, run these offline exercises with Python 3.11 or newer. No model key or extra package is required.
+
+```bash
+python3 -B community/kitchen.py brief debugger WK-002
+python3 -B community/kitchen.py case q17
+python3 -B community/kitchen.py check q17 community/samples/q17.json
+python3 -B community/kitchen.py demo
+python3 -B community/prepare_examples.py
+python3 -B community/test_kitchen.py -v
+```
+
+Expect `FINDINGS` for q17. Compare it with h29, which consumes the waiting entry. The demo reads four recorded reviews. The gate exercise checks 26 routing decisions, including when to call the Architect. Neither exercise sends data to a provider, changes a job or authorizes a pull request. Read [the review protocol](community/protocol/review.md) to submit your own assessment.
 
 ## Run the visual app
 
@@ -87,7 +103,7 @@ The command-line course uses only Python's standard library. From the repository
 python3 -B scripts/check_companion.py
 ```
 
-It checks the 62-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures, duplicate-coverage demonstration and generated-sequence/mutation lab in temporary directories. The optional Streamlit UI checks have a [separate command](docs/learning-app.md#validate).
+It checks the nine Community Edition tests, the four review examples and the 26 routing examples alongside the 62-test harness, six policy tests, feature and bug replays, seven-job capstone, seven recorded contract fixtures, duplicate-coverage demonstration and generated-sequence/mutation lab in temporary directories. The optional Streamlit UI checks have a [separate command](docs/learning-app.md#validate).
 
 ## Follow the book chapter by chapter
 
@@ -114,6 +130,7 @@ Choose fresh workspace/root names when repeating an individual demo. An expected
 | Chapter 13: test the gate | `software-kitchen/companion/coverage_lab.py` and `guardrails_lab.py` |
 | Chapter 14: capstone | `factory.py capstone` |
 | Chapter 15: walk through the factory, screen by screen | [Run the visual app](#run-the-visual-app) with `software-kitchen/companion/streamlit_app.py`, `learning_app.py` and `factory_core/`; follow the [app guide](docs/learning-app.md) |
+| Chapter 16 | [Community Edition workshop](community/README.md) and [field guide](community/field-guide.pdf) |
 | Reference case study | `software-kitchen/integrations/reference_policy.py` |
 | Editable diagrams | `software-kitchen/diagrams/` contains SVG and Mermaid versions |
 

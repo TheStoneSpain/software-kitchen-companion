@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "B1": "Successive promotions preserve FIFO order.",
+    "B2": "A promoted guest leaves the waiting queue.",
+    "B3": "A drained queue cannot promote the same guest again.",
+    "B4": "The public JSON command exposes the corrected state transition."
+  },
+  "scenario": {
+    "capacity": 2,
+    "guests": [
+      "Ada",
+      "Dana",
+      "Ben",
+      "Cleo"
+    ],
+    "actions": [
+      {
+        "op": "cancel",
+        "guest": "Ada"
+      },
+      {
+        "op": "cancel",
+        "guest": "Dana"
+      },
+      {
+        "op": "promote"
+      },
+      {
+        "op": "promote"
+      }
+    ]
+  },
+  "files": {
+    "kitchen/booking.py": "from dataclasses import dataclass\n\n\n@dataclass(frozen=True)\nclass Booking:\n    status: str\n    position: int | None = None\n\n\nclass ReservationDesk:\n    def __init__(self, capacity: int):\n        if type(capacity) is not int or capacity < 1:\n            raise ValueError('capacity must be a positive integer')\n        self.capacity = capacity\n        self.confirmed: list[str] = []\n        self.waiting: list[str] = []\n\n    def request(self, guest: str) -> Booking:\n        if not isinstance(guest, str) or not guest.strip():\n            raise ValueError('guest must be a non-empty name')\n        guest = guest.strip()\n        if len(self.confirmed) < self.capacity:\n            self.confirmed.append(guest)\n            return Booking('CONFIRMED')\n        return self._enqueue(guest)\n\n    def _enqueue(self, guest: str) -> Booking:\n        self.waiting.append(guest)\n        return Booking('WAITLISTED', len(self.waiting))\n\n    def cancel(self, guest: str) -> bool:\n        if not isinstance(guest, str) or not guest.strip():\n            raise ValueError('guest must be a non-empty name')\n        guest = guest.strip()\n        if guest not in self.confirmed:\n            return False\n        self.confirmed.remove(guest)\n        return True\n\n    def promote_next(self) -> str | None:\n        if len(self.confirmed) >= self.capacity or not self.waiting:\n            return None\n        guest = self.waiting[0]\n        self.confirmed.append(guest)\n        return guest\n",
+    "kitchen/app.py": "\"\"\"One local service: book guests, then perform explicit cancellation/promotion.\"\"\"\nimport json\nimport sys\nfrom dataclasses import asdict\nfrom kitchen.booking import ReservationDesk\n\n\ndef serve(payload: dict) -> dict:\n    desk = ReservationDesk(payload['capacity'])\n    bookings = [asdict(desk.request(guest)) for guest in payload['guests']]\n    actions = payload.get('actions', [])\n    if not isinstance(actions, list):\n        raise ValueError('actions must be a list')\n    results = []\n    for action in actions:\n        if not isinstance(action, dict):\n            raise ValueError('each action must be an object')\n        if action.get('op') == 'cancel':\n            results.append({'op': 'cancel', 'cancelled': desk.cancel(action['guest'])})\n        elif action.get('op') == 'promote':\n            results.append({'op': 'promote', 'guest': desk.promote_next()})\n        else:\n            raise ValueError('action op must be cancel or promote')\n    return {'bookings': bookings, 'actions': results,\n            'confirmed': desk.confirmed, 'waiting': desk.waiting}\n\n\ndef main() -> int:\n    try:\n        payload = json.load(sys.stdin)\n        if not isinstance(payload, dict) or not isinstance(payload.get('guests'), list):\n            raise ValueError('provide capacity and a guests list')\n        result = serve(payload)\n    except (ValueError, KeyError, TypeError) as error:\n        print(json.dumps({'error': str(error)}), file=sys.stderr)\n        return 2\n    print(json.dumps(result))\n    return 0\n\n\nif __name__ == '__main__':\n    raise SystemExit(main())\n"
+  }
+}

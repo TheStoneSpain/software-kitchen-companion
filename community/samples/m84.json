@@ -1,0 +1,13 @@
+{
+  "case": "m84",
+  "digest": "ec8342c5715366585995b1417453d927952baa8483abd3f8ca765da6a7fc43a5",
+  "status": "complete",
+  "covered": [
+    "AC1",
+    "AC2",
+    "AC3",
+    "AC4"
+  ],
+  "findings": [],
+  "gaps": []
+}

@@ -1,0 +1,21 @@
+{
+  "case": "q17",
+  "digest": "c5efa1d9756a2cabc1d334621b4148d0b8d4b465b120a5adb948107584da8a01",
+  "status": "complete",
+  "covered": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "findings": [
+    {
+      "criterion": "B2",
+      "line": 43,
+      "severity": "blocker",
+      "reason": "Reading the first entry leaves Ben waiting after promotion. The next promotion returns Ben again instead of Cleo, violating B1 and exposing a stale queue through the caller.",
+      "path": "kitchen/booking.py"
+    }
+  ],
+  "gaps": []
+}

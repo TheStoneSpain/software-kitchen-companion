@@ -15,6 +15,17 @@ def main():
     with tempfile.TemporaryDirectory(prefix='software-kitchen-check-') as name:
         work = Path(name) / 'software-kitchen'
         shutil.copytree(source, work, ignore=shutil.ignore_patterns('__pycache__', '.runs', '.factory'))
+        workshop = source.parent / 'community'
+        for script, args, expected in (
+            ('test_kitchen.py', [], 'Ran 9 tests'),
+            ('prepare_examples.py', [], '26 proposed routing examples matched'),
+            ('kitchen.py', ['demo'], 'q17 FINDINGS\nm84 NO_FINDINGS\nh29 NO_FINDINGS\nv53 FINDINGS'),
+        ):
+            run = subprocess.run([sys.executable, '-B', script, *args], cwd=workshop,
+                                 capture_output=True, text=True, timeout=30)
+            if run.returncode or expected not in (run.stdout + run.stderr):
+                raise RuntimeError(f'{script} failed\n{run.stdout}\n{run.stderr}')
+            results.append({'check': 'community/' + script, 'result': 'PASS'})
         cases = [
             (['-m', 'unittest', 'discover', '-s', 'tests', '-v'], 'harness'),
             (['../integrations/reference_policy.py', 'demo'], 'policy'),

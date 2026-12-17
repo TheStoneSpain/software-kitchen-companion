@@ -1,0 +1,21 @@
+{
+  "case": "v53",
+  "digest": "7343c6737a6ca04f68bf2e8ee626e85b87caa03f67f683170a14bc9f71ce3c95",
+  "status": "complete",
+  "covered": [
+    "AC1",
+    "AC2",
+    "AC3",
+    "AC4"
+  ],
+  "findings": [
+    {
+      "criterion": "AC1",
+      "line": 25,
+      "severity": "blocker",
+      "reason": "A full service returns FULL with no queue position. Ben should be WAITLISTED at position 1. No arrival is added to the waiting list, so order is lost through the JSON command.",
+      "path": "kitchen/booking.py"
+    }
+  ],
+  "gaps": []
+}

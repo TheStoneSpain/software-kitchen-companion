@@ -1,0 +1,52 @@
+{
+  "scout": [
+    "map-impact",
+    "define-state"
+  ],
+  "planner": [
+    "clarify-intent",
+    "specify-examples",
+    "plan-slices",
+    "route-work",
+    "define-state",
+    "assess-design"
+  ],
+  "architect": [
+    "assess-design",
+    "record-decision",
+    "route-work",
+    "define-state"
+  ],
+  "debugger": [
+    "reproduce-defect",
+    "define-state",
+    "design-regression",
+    "check-evidence"
+  ],
+  "builder": [
+    "design-regression",
+    "prove-change",
+    "check-evidence",
+    "assess-design"
+  ],
+  "refactorer": [
+    "assess-design",
+    "preserve-behavior",
+    "check-evidence"
+  ],
+  "verifier": [
+    "check-evidence",
+    "challenge-tests",
+    "design-regression"
+  ],
+  "reviewer": [
+    "review-change",
+    "challenge-tests",
+    "draft-handoff"
+  ],
+  "security-reviewer": [
+    "review-access",
+    "recover-draft",
+    "record-decision"
+  ]
+}
